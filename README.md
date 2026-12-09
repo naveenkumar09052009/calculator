@@ -1,5 +1,6 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date:03-12-2026
+## Ref No:26019228
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -18,16 +19,84 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 10. Test the calculator with different arithmetic operations.
 
 ## PROGRAM
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    display: flex;
+    justify-content: center;
+    font-family: "Poppins", sans-serif;
+    background-color: palegreen;
+}
+
+#brand{
+    margin-top: 0;
+    text-align: right;
+    margin-right: 10px;
+    color: white;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+}
+.box{
+    background-color: rgb(38, 38, 38);
+    width: 50vh;
+    height: 480px;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 80px;
+}
+
+#textfield{
+    color: white;
+    text-align: right;
+    line-height: 0px;
+    margin-right: 10px;
+    font-size: 30px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.textarea{
+    background-color: rgb(0, 71, 0);
+    height: 60px;
+    width: 49vh;
+    border-radius: 5px;
+    border-color: rgba(80, 80, 80, 0.64);
+    border-width: 4px;
+    border-style: solid;
+}
+
+.buttons {
+    width: 50px;
+    height: 60px;
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(4,minmax(87px,4fr));
+}
+
+.btn {
+    font-size: 30px;
+    background-color: rgb(61, 61, 61);
+    border:0;
+    margin-right: 5px;
+    color: white;
+    border-radius: 25%;
+}
+
+.spl_btn {
+    font-size: 30px;
+    background-color: rgb(61, 61, 61);
+    border:0;
+    margin-right: 5px;
+    color: rgb(29, 143, 1);
+    border-radius: 25%;
+}
 
 
 
 ## OUTPUT
+<img width="697" height="787" alt="Screenshot 2026-12-09 201057" src="https://github.com/user-attachments/assets/21aec678-07c9-40c6-b22b-df7222cfe01f" />
 
 
 ## RESULT
 
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
 
-## RESULT
-
-Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
